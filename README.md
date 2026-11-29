@@ -3,6 +3,8 @@
 FastAPI + SQLite backend, plain HTML/CSS/JS frontend.
 
 ## Run
+git clone https://github.com/inamullah-cloud/job_portal.git
+cd job_portal 
     python -m venv venv && source venv/bin/activate   # Windows: venv\Scripts\activate
     pip install -r requirements.txt
     uvicorn main:app --reload
