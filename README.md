@@ -3,12 +3,17 @@
 FastAPI + SQLite backend, plain HTML/CSS/JS frontend.
 
 ## Run
-   git clone https://github.com/inamullah-cloud/job_portal.git
-cd job_portal 
-    python -m venv venv && source venv/bin/activate   # Windows: venv\Scripts\activate
-    pip install -r requirements.txt
-    uvicorn main:app --reload
+
+```bash
+git clone https://github.com/inamullah-cloud/job_portal.git
+cd job_portal
+python -m venv venv && source venv/bin/activate  # Windows: venv\Scripts\activate
+pip install -r requirements.txt
+uvicorn main:app --reload
+```
+
 Open http://127.0.0.1:8000
+
 
 ## Try it
 1. Sign up as "I'm hiring" -> post a job.
