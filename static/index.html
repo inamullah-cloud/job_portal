@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Job Portal Lite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#/jobs">Job Portal Lite</a>
+    <nav id="nav" aria-label="Main"></nav>
+  </header>
+
+  <main id="app"></main>
+
+  <dialog id="applyDlg">
+    <form id="applyForm">
+      <h2 id="applyTitle">Apply</h2>
+      <label>Short note <span class="opt">(optional)</span>
+        <textarea name="note" rows="4" maxlength="1000" placeholder="Why are you a good fit?"></textarea>
+      </label>
+      <label>CV <span class="opt">(PDF, up to 5 MB)</span>
+        <input type="file" name="cv" accept="application/pdf,.pdf" required>
+      </label>
+      <p class="error" id="applyError" role="alert"></p>
+      <div class="row end">
+        <button type="button" class="ghost" id="applyCancel">Cancel</button>
+        <button type="submit" class="primary">Send application</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
